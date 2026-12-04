@@ -13,7 +13,7 @@ public class AllDays {
 
     private static final List<Day> DAYS = List.of(
             new Day("Day 01", Day01::main, "57062816", "163021374"),
-//            new Day("Day 02", Day02::main, "", ""),
+            new Day("Day 02", Day02::main, "3585", "5977"),
 //            new Day("Day 03", Day03::main, "", ""),
 //            new Day("Day 04", Day04::main, "", ""),
 //            new Day("Day 05", Day05::main, "", ""),
