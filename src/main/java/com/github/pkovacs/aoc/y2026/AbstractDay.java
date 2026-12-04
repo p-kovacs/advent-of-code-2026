@@ -4,10 +4,12 @@ import java.lang.StackWalker.Option;
 import java.nio.file.Path;
 import java.util.Locale;
 
+import com.github.pkovacs.util.Utils;
+
 /**
  * Abstract base class of the Day classes.
  */
-public abstract class AbstractDay {
+public abstract class AbstractDay extends Utils {
 
     protected AbstractDay() {
     }
