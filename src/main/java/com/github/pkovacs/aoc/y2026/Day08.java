@@ -27,8 +27,10 @@ public class Day08 extends AbstractDay {
         }
 
         // Find the block of the requested character (end index and step number).
-        long step = 0;
-        long end = seed.length() - 1;
+        // N steps adds N*(N+1)/2 characters to the seed, and we need minimum K=index-seed.length()+1 of them, so
+        // minimum sqrt(2*K) steps are clearly required. Let's start the loop from this limit to make it faster.
+        long step = (long) Math.sqrt(2 * (index - seed.length() + 1));
+        long end = seed.length() - 1 + step * (step + 1) / 2;
         while (end < index) {
             end += ++step;
         }
