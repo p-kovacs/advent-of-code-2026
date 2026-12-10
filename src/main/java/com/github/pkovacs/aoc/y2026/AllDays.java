@@ -21,7 +21,7 @@ public class AllDays {
             new Day("Day 07", Day07::main, "10599,11485", "14464,16258"),
             new Day("Day 08", Day08::main, "kmtfcdmtqtqwcdmk", "cftmkfqwmdcmkfqw"),
 //            new Day("Day 09", Day09::main, "", ""),
-//            new Day("Day 10", Day10::main, "", ""),
+            new Day("Day 10", Day10::main, "36759011328", "787802400"),
 //            new Day("Day 11", Day11::main, "", ""),
 //            new Day("Day 12", Day12::main, "", ""),
             new Day("The End", null, null, null)
